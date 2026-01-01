@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pape Mamadou SALL | Étudiant en MIAGE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Chargement du portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Header avec Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo" data-page="accueil">
+                    <span class="logo-text">PAPE MAMADOU</span>
+                    <span class="logo-subtext">SALL</span>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link nav-active" data-page="accueil">
+                            <i class="fas fa-home"></i>
+                            <span>Accueil</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#parcours" class="nav-link" data-page="parcours">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Parcours</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#competences" class="nav-link" data-page="competences">
+                            <i class="fas fa-code"></i>
+                            <span>Compétences</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projets" class="nav-link" data-page="projets">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Projets</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-page="contact">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="theme-switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <label for="theme-toggle" class="theme-toggle-label">
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon"></i>
+                        <span class="theme-toggle-ball"></span>
+                    </label>
+                </div>
+            </nav>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main class="main-content">
+        <!-- Page Accueil -->
+        <section id="accueil" class="page page-active">
+            <div class="container">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <div class="hero-badge">Étudiant en Licence 3</div>
+                        <h1 class="hero-title">
+                            <span class="title-line">Je suis</span>
+                            <span class="title-line highlight">Pape Mamadou SALL</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Méthodes Informatiques Appliquées à la Gestion des Entreprises
+                            <span class="subtitle-underline"></span>
+                        </p>
+                        <p class="hero-description">
+                            Passionné par le développement web, l'analyse de données et l'innovation technologique.
+                            Je mets mes compétences au service de projets ambitieux avec rigueur et créativité.
+                        </p>
+                        
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary" data-page="contact">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Me contacter</span>
+                            </a>
+                            <a href="#parcours" class="btn btn-outline" data-page="parcours">
+                                <i class="fas fa-eye"></i>
+                                <span>Voir mon parcours</span>
+                            </a>
+                            <a href="DOSSIERPDF/Mon CV  (1).pdf" class="btn btn-download" target="_blank">
+                                <i class="fas fa-download"></i>
+                                <span>CV PDF</span>
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="3">0</div>
+                                <div class="stat-label">Années d'études</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="12">0</div>
+                                <div class="stat-label">Projets réalisés</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="2">0</div>
+                                <div class="stat-label">Expériences</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image">
+                        <div class="image-wrapper">
+                            <div class="profile-image">
+                                <img src="image/WhatsApp Image 2025-12-31 at 19.10.11.jpeg" alt="Pape Mamadou SALL" class="profile-img">
+                                <div class="image-border"></div>
+                                <div class="image-glow"></div>
+                            </div>
+                            
+                            <div class="floating-elements">
+                                <div class="floating-element element-1">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <div class="floating-element element-2">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <div class="floating-element element-3">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="floating-element element-4">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Section Universités -->
+                <div class="universities-section">
+                    <h2 class="section-title">Formation Universitaire</h2>
+                    <div class="university-cards">
+                        <div class="university-card">
+                            <div class="university-logo">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="university-info">
+                                <h3>Université Gaston Berger</h3>
+                                <p>Licence 3 MIAGE (en cours)</p>
+                                <div class="university-period">Depuis Avril 2025</div>
+                            </div>
+                        </div>
+                        <div class="university-card">
+                            <div class="university-logo">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="university-info">
+                                <h3>Mention MASS</h3>
+                                <p>Mathématiques Appliquées et Sciences Sociales</p>
+                                <div class="university-period">2022 - 2024</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page Parcours -->
+        <section id="parcours" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Mon Parcours Académique</h2>
+                    <p class="page-subtitle">Un voyage d'apprentissage et de croissance continue</p>
+                </div>
+                
+                <!-- Timeline -->
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-items">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2025 - Présent</div>
+                            <div class="timeline-content">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div class="timeline-card">
+                                    <h3>Licence 3 MIAGE</h3>
+                                    <h4>Université Gaston Berger</h4>
+                                    <p>Spécialisation en méthodes informatiques appliquées à la gestion des entreprises avec focus sur le développement web, les bases de données et l'analyse financière.</p>
+                                    <div class="timeline-tags">
+                                        <span class="tag">Développement Web</span>
+                                        <span class="tag">Gestion de projet</span>
+                                        <span class="tag">Analyse financière</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023 - 2024</div>
+                            <div class="timeline-content">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="timeline-card">
+                                    <h3>Licence 2 MASS</h3>
+                                    <h4>Université Gaston Berger</h4>
+                                    <p>Approfondissement des mathématiques appliquées avec orientation vers les sciences sociales et initiation aux méthodes quantitatives.</p>
+                                    <div class="timeline-tags">
+                                        <span class="tag">Mathématiques appliquées</span>
+                                        <span class="tag">Analyse quantitative</span>
+                                        <span class="tag">Sciences sociales</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022 - 2023</div>
+                            <div class="timeline-content">
+                                <div class="timeline-icon">
+                                    <i class="fas fa-calculator"></i>
+                                </div>
+                                <div class="timeline-card">
+                                    <h3>Licence 1 MASS</h3>
+                                    <h4>Université Gaston Berger</h4>
+                                    <p>Fondamentaux en mathématiques appliquées et découverte des applications en sciences sociales et économiques.</p>
+                                    <div class="timeline-tags">
+                                        <span class="tag">Fondamentaux mathématiques</span>
+                                        <span class="tag">Initiation aux sciences sociales</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Expériences -->
+                <div class="experiences-section">
+                    <h2 class="section-title">Expériences & Leadership</h2>
+                    
+                    <div class="experiences-grid">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-badge">Projet Universitaire</div>
+                                <div class="experience-period">2024 - 2025</div>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Chef de Projet - Kaay Loger</h3>
+                                <h4>Plateforme web de recherche de logements étudiants</h4>
+                                <ul class="experience-list">
+                                    <li>Pilotage d'une équipe de 5 étudiants pour la conception et développement</li>
+                                    <li>Analyse des besoins utilisateurs et définition des fonctionnalités</li>
+                                    <li>Supervision du développement frontend (HTML/CSS/JavaScript)</li>
+                                    <li>Élaboration du cahier des charges et gestion de projet</li>
+                                </ul>
+                            </div>
+                            <div class="experience-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Gestion de projet</span>
+                            </div>
+                        </div>
+                        
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-badge">Leadership</div>
+                                <div class="experience-period">Depuis Juillet 2025</div>
+                            </div>
+                            <div class="experience-content">
+                                <h3>Président du Club MASS</h3>
+                                <h4>Club Mathématiques Appliquées et Sciences Sociales</h4>
+                                <ul class="experience-list">
+                                    <li>Leadership opérationnel et stratégique du club étudiant</li>
+                                    <li>Organisation d'événements académiques et ateliers</li>
+                                    <li>Coordination des activités et initiatives communautaires</li>
+                                    <li>Renforcement de la cohésion et engagement des membres</li>
+                                </ul>
+                            </div>
+                            <div class="experience-tech">
+                                <span>Leadership</span>
+                                <span>Organisation</span>
+                                <span>Communication</span>
+                                <span>Gestion d'équipe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page Compétences -->
+        <section id="competences" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Mes Compétences</h2>
+                    <p class="page-subtitle">Un ensemble de compétences techniques et professionnelles en développement</p>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain"></i>
+                        Soft Skills
+                    </h3>
+                    <div class="softskills-grid">
+                        <div class="softskill-card">
+                            <div class="softskill-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <h4>Rigueur & Organisation</h4>
+                            <p>Capacité à structurer et planifier le travail avec précision et méthode.</p>
+                        </div>
+                        <div class="softskill-card">
+                            <div class="softskill-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Esprit Collaboratif</h4>
+                            <p>Excellente capacité à travailler en équipe et à contribuer à des objectifs communs.</p>
+                        </div>
+                        <div class="softskill-card">
+                            <div class="softskill-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h4>Autonomie</h4>
+                            <p>Capacité à apprendre et progresser de manière indépendante et proactive.</p>
+                        </div>
+                        <div class="softskill-card">
+                            <div class="softskill-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h4>Prise de Parole</h4>
+                            <p>Aisance à s'exprimer en public et à communiquer efficacement.</p>
+                        </div>
+                        <div class="softskill-card">
+                            <div class="softskill-icon">
+                                <i class="fas fa-flag"></i>
+                            </div>
+                            <h4>Leadership</h4>
+                            <p>Capacité à guider, motiver et fédérer une équipe vers un objectif commun.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Compétences Techniques -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Compétences Techniques
+                    </h3>
+                    
+                    <div class="tech-skills-container">
+                        <!-- Langages de Programmation -->
+                        <div class="tech-category">
+                            <h4>Langages de Programmation</h4>
+                            <div class="skills-bars">
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>HTML/CSS/JavaScript</span>
+                                        <span class="skill-percent">90%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>Python</span>
+                                        <span class="skill-percent">85%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>Java</span>
+                                        <span class="skill-percent">75%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>C/C++</span>
+                                        <span class="skill-percent">80%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="80"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Outils & Technologies -->
+                        <div class="tech-category">
+                            <h4>Outils & Technologies</h4>
+                            <div class="tools-grid">
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-file-excel"></i>
+                                    </div>
+                                    <span>Excel</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <span>PostgreSQL</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fab fa-r-project"></i>
+                                    </div>
+                                    <span>R Studio</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-calculator"></i>
+                                    </div>
+                                    <span>Scilab</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <span>VS Code</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-wrench"></i>
+                                    </div>
+                                    <span>QT Creator</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fab fa-git-alt"></i>
+                                    </div>
+                                    <span>Git</span>
+                                </div>
+                                <div class="tool-item">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <span>Power BI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Langues -->
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-language"></i>
+                        Langues
+                    </h3>
+                    <div class="languages-container">
+                        <div class="language-card">
+                            <div class="language-info">
+                                <h4>Français</h4>
+                                <p>Langue maternelle</p>
+                            </div>
+                            <div class="language-level">
+                                <div class="level-dots">
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                </div>
+                                <span class="level-text">C2 - Maîtrise complète</span>
+                            </div>
+                        </div>
+                        <div class="language-card">
+                            <div class="language-info">
+                                <h4>Anglais</h4>
+                                <p>Compétence professionnelle</p>
+                            </div>
+                            <div class="language-level">
+                                <div class="level-dots">
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                    <span class="dot active"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="level-text">B2 - Intermédiaire avancé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page Projets -->
+        <section id="projets" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Mes Projets</h2>
+                    <p class="page-subtitle">Réalisations académiques et personnelles en développement</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Projet Kaay Loger -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-badge">Projet Principal</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Kaay Loger</h3>
+                            <p>Plateforme web de recherche de logements étudiants pour l'Université Gaston Berger.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-features">
+                                <span><i class="fas fa-check"></i> Recherche avancée</span>
+                                <span><i class="fas fa-check"></i> Système de réservation</span>
+                                <span><i class="fas fa-check"></i> Interface responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Projet Gestion Académique -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-badge">Application Desktop</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Système de Gestion Académique</h3>
+                            <p>Application desktop pour la gestion des étudiants, cours et notes avec interface intuitive.</p>
+                            <div class="project-tech">
+                                <span>Java</span>
+                                <span>JavaFX</span>
+                                <span>MySQL</span>
+                                <span>MVC</span>
+                            </div>
+                            <div class="project-features">
+                                <span><i class="fas fa-check"></i> Gestion des étudiants</span>
+                                <span><i class="fas fa-check"></i> Suivi des notes</span>
+                                <span><i class="fas fa-check"></i> Rapports statistiques</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Projet Analyse Données -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-badge">Data Science</div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Analyse de Données Économiques</h3>
+                            <p>Projet d'analyse de données économiques avec visualisations et modèles prédictifs.</p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                                <span>Scikit-learn</span>
+                            </div>
+                            <div class="project-features">
+                                <span><i class="fas fa-check"></i> Nettoyage des données</span>
+                                <span><i class="fas fa-check"></i> Visualisations interactives</span>
+                                <span><i class="fas fa-check"></i> Modèles prédictifs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projets supplémentaires -->
+                <div class="mini-projects">
+                    <h3 class="mini-projects-title">Autres Réalisations</h3>
+                    <div class="mini-projects-grid">
+                        <div class="mini-project">
+                            <div class="mini-project-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h4>Calculatrice Scientifique</h4>
+                            <p>Application C++ avec interface QT</p>
+                        </div>
+                        <div class="mini-project">
+                            <div class="mini-project-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h4>Jeu du Scrabble</h4>
+                            <p>Version numérique avec scoring</p>
+                        </div>
+                        <div class="mini-project">
+                            <div class="mini-project-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <h4>Dashboard Financier</h4>
+                            <p>Visualisation de données Excel</p>
+                        </div>
+                        <div class="mini-project">
+                            <div class="mini-project-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Site Responsive</h4>
+                            <p>Adaptation mobile-first</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page Contact -->
+        <section id="contact" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2 class="page-title">Contactez-moi</h2>
+                    <p class="page-subtitle">Disponible pour des opportunités académiques et professionnelles</p>
+                </div>
+                
+                <div class="contact-container">
+                    <!-- Informations de contact -->
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <h3>Informations de Contact</h3>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <a href="mailto:sall.pape-mamadou@ugb.edu.sn">sall.pape-mamadou@ugb.edu.sn</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Téléphone</h4>
+                                    <a href="tel:+221770557689">+221 77 055 76 89</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Localisation</h4>
+                                    <p>Guédiawaye, Dakar, Sénégal</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-university"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Université</h4>
+                                    <p>Université Gaston Berger, Saint-Louis</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Liens rapides -->
+                        <div class="quick-links">
+                            <h3>Liens Rapides</h3>
+                            <a href="assets/pdf/cv-pape-mamadou.pdf" class="quick-link" target="_blank">
+                                <i class="fas fa-file-pdf"></i>
+                                <span>Télécharger mon CV complet</span>
+                            </a>
+                            <a href="#parcours" class="quick-link" data-page="parcours">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Voir mon parcours académique</span>
+                            </a>
+                            <a href="#projets" class="quick-link" data-page="projets">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>Découvrir mes projets</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Réseaux sociaux -->
+                        <div class="social-contact">
+                            <h3>Réseaux Professionnels</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link linkedin">
+                                    <i class="fab fa-linkedin-in"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="#" class="social-link github">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="#" class="social-link twitter">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link researchgate">
+                                    <i class="fab fa-researchgate"></i>
+                                    <span>ResearchGate</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulaire de contact -->
+                    <div class="contact-form-container">
+                        <div class="form-header">
+                            <h3>Envoyez-moi un message</h3>
+                            <p>Je réponds généralement dans les 24 heures</p>
+                        </div>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" class="form-input" required>
+                                <div class="input-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Adresse email *</label>
+                                <input type="email" id="email" class="form-input" required>
+                                <div class="input-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Sujet</label>
+                                <input type="text" id="subject" class="form-input">
+                                <div class="input-icon">
+                                    <i class="fas fa-tag"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" class="form-textarea" rows="5" required></textarea>
+                                <div class="input-icon">
+                                    <i class="fas fa-comment"></i>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Envoyer le message</span>
+                            </button>
+                            
+                            <div class="form-footer">
+                                <p><i class="fas fa-info-circle"></i> Tous les champs marqués d'un * sont obligatoires</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#accueil" class="logo" data-page="accueil">
+                        <span class="logo-text">PAPE MAMADOU</span>
+                        <span class="logo-subtext">SALL</span>
+                    </a>
+                    <p class="footer-description">
+                        Étudiant passionné en MIAGE, à la recherche de nouvelles opportunités académiques et professionnelles.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="monCV.html" data-page="accueil">Accueil</a></li>
+                        <li><a href="parcours" data-page="parcours">Parcours</a></li>
+                        <li><a href="#competences" data-page="competences">Compétences</a></li>
+                        <li><a href="#projets" data-page="projets">Projets</a></li>
+                        <li><a href="#contact" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> sall.pape-mamadou@ugb.edu.sn</p>
+                    <p><i class="fas fa-phone"></i> +221 77 055 76 89</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Guédiawaye, Sénégal</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2025 Pape Mamadou SALL. Tous droits réservés.
+                </div>
+                <div class="footer-credits">
+                    Développé avec <i class="fas fa-heart"></i> par Pape Mamadou SALL
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="particle.js"></script>
+    <script src="animation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
